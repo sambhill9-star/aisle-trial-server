@@ -4,7 +4,7 @@ The online part of Aisle Trial: rooms, quick play and the rules, with no picture
 
 To run it on Render, choose New, then Blueprint, and pick this repository. The settings are in render.yaml. When it's up, open its address with /health on the end and you should get a short reply.
 
-To run it on your own computer you need Node 22 or newer:
+To run it on your own computer you need Node 22:
 
     npm install
     npm start
