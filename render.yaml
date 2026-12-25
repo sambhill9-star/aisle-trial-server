@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: aisle-trial
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    numInstances: 1
+    envVars:
+      - key: MAX_ROOMS
+        value: "3"
